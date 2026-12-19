@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<!-- A 個人品牌：楊智帆 yang-zhifan-muse，製作者 Muse -->
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>楊智帆｜感情語錄作家・網路行銷 @me26cc</title>
+<meta name="description" content="楊智帆（@me26cc）感情語錄作家、心情語錄、KOL、商業拍攝、網路行銷。自娛娛人，只說一句就懂的話。">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth}
+body{font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;background:#fff8f1;color:#20233a;font-size:22px;line-height:1.75;word-break:keep-all;line-break:strict;overflow-wrap:break-word}
+img{max-width:100%;display:block}
+a{color:#c2335f}
+.nw{white-space:nowrap}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+section{padding:84px 0}
+h2{font-size:44px;line-height:1.3;margin-bottom:14px}
+h2 .en{display:block;font-size:20px;letter-spacing:4px;color:#c2335f;font-weight:700}
+.lead{max-width:860px;color:#4a4e68;margin-bottom:36px}
+.rise{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
+.rise.show{opacity:1;transform:none}
+#prog{position:fixed;top:0;left:0;height:5px;background:linear-gradient(90deg,#ff5c8a,#ffb35c);width:0;z-index:99}
+header{position:fixed;top:0;left:0;right:0;z-index:90;background:rgba(255,248,241,.92);backdrop-filter:blur(8px);border-bottom:1px solid #f3ddcb}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px 28px;max-width:1280px;margin:0 auto}
+.logo{font-weight:900;font-size:26px;color:#20233a;text-decoration:none}
+.logo span{color:#c2335f}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{color:#20233a;text-decoration:none;font-size:20px;font-weight:700}
+nav a:hover,nav a.cur{color:#c2335f}
+.menu{display:none;background:#20233a;color:#fff;border:0;border-radius:10px;padding:8px 16px;font-size:20px}
+.dots{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:80;display:flex;flex-direction:column;gap:14px}
+.dots a{width:14px;height:14px;border-radius:50%;background:#e8c9b8;border:2px solid #fff}
+.dots a.cur{background:#c2335f;transform:scale(1.35)}
+.hero{padding:150px 0 70px;background:radial-gradient(circle at 85% 10%,#ffd9e4 0,transparent 42%),radial-gradient(circle at 5% 90%,#ffe7c4 0,transparent 40%),#fff8f1;overflow:hidden;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+.tag{display:inline-block;background:#20233a;color:#fff;border-radius:999px;padding:6px 20px;font-size:20px;font-weight:700;margin-bottom:20px}
+h1{font-size:82px;line-height:1.12;letter-spacing:2px}
+h1 .pink{color:#c2335f}
+.handle{font-size:28px;font-weight:800;color:#7a5c2e;margin:10px 0 18px}
+.typing{font-size:30px;font-weight:800;min-height:56px;color:#20233a}
+.typing::after{content:"▍";color:#c2335f;animation:blink 1s infinite}
+@keyframes blink{50%{opacity:0}}
+.hero p{color:#4a4e68;max-width:620px;margin:14px 0 28px}
+.btns{display:flex;gap:16px;flex-wrap:wrap}
+.btn{display:inline-block;background:#c2335f;color:#fff;text-decoration:none;font-weight:800;border-radius:999px;padding:13px 30px;box-shadow:0 10px 24px rgba(194,51,95,.3);transition:transform .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn.ghost{background:#fff;color:#20233a;border:2px solid #20233a;box-shadow:none}
+.hero-photo{position:relative;transform:rotate(2deg)}
+.hero-photo img{border-radius:28px;aspect-ratio:4/5;object-fit:cover;object-position:center 22%;box-shadow:0 30px 60px rgba(32,35,58,.28);width:100%}
+.hero-photo figcaption{position:absolute;left:18px;bottom:18px;background:rgba(32,35,58,.88);color:#fff;border-radius:14px;padding:8px 18px;font-size:20px}
+.stamp{position:absolute;top:-22px;right:-10px;background:#ffb35c;color:#20233a;font-weight:900;border-radius:50%;width:128px;height:128px;display:flex;align-items:center;justify-content:center;text-align:center;transform:rotate(12deg);font-size:22px;line-height:1.35;box-shadow:0 14px 30px rgba(0,0,0,.18);z-index:2}
+.marquee{background:#20233a;color:#fff;overflow:hidden;padding:14px 0}
+.marquee div{display:flex;gap:44px;white-space:nowrap;width:max-content;animation:mq 26s linear infinite;font-weight:800;font-size:22px}
+@keyframes mq{to{transform:translateX(-50%)}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.stat{background:#fff;border:2px solid #f3ddcb;border-radius:22px;padding:28px 22px;text-align:center;color:#20233a;transition:transform .3s,box-shadow .3s}
+.stat:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(194,51,95,.16)}
+.stat b{font-size:52px;color:#c2335f;display:block;line-height:1.2}
+.stat>span{color:#4a4e68;font-size:20px}
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:start}
+.about-grid img{border-radius:24px;aspect-ratio:3/4;object-fit:cover;object-position:center 18%;width:100%}
+.bio{background:#20233a;color:#fff;border-radius:24px;padding:36px}
+.bio h3{font-size:30px;margin-bottom:16px;color:#ffb35c}
+.bio p{margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.chips span{background:#fff;color:#20233a;border-radius:999px;padding:6px 18px;font-size:20px;font-weight:700}
+.dark{background:#20233a;color:#fff}
+.dark .lead{color:#d8daf0}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.flip{perspective:1200px;min-height:380px;cursor:pointer;background:none;border:0;text-align:left;font:inherit}
+.flip-inner{display:block;position:relative;width:100%;height:100%;min-height:380px;transition:transform .8s;transform-style:preserve-3d}
+.flip.flipped .flip-inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:24px;padding:32px;display:flex;flex-direction:column;justify-content:space-between}
+.face.front{background:#fff;color:#20233a}
+.face.back{background:linear-gradient(150deg,#ff5c8a,#ffb35c);color:#20233a;transform:rotateY(180deg)}
+.face .q{display:block;font-size:27px;font-weight:800;line-height:1.6;color:#20233a}
+.face .meta{display:block;font-size:20px;color:#6a6e8c}
+.face.back .meta{color:#4a2c14}
+.face .sign{font-size:22px;font-weight:900;color:#c2335f}
+.hint{margin-top:22px;color:#d8daf0;font-size:20px}
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.svc{background:#fff;border-radius:22px;padding:28px 24px;border-top:8px solid #ff5c8a;color:#20233a;transition:transform .3s}
+.svc:nth-child(2n){border-top-color:#ffb35c}
+.svc:hover{transform:translateY(-6px) rotate(-.5deg)}
+.svc h3{font-size:26px;margin-bottom:8px;color:#20233a}
+.svc p{color:#4a4e68;font-size:20px}
+.bni{background:linear-gradient(135deg,#fff0e2,#ffe3ec)}
+.bni-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.bni-grid img{border-radius:24px;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;width:100%}
+.bigquote{font-size:38px;font-weight:900;line-height:1.5;margin:18px 0}
+.talk{background:#fff;color:#20233a;border-radius:18px;padding:22px 26px;margin-top:18px;border-left:8px solid #c2335f}
+.talk p{color:#4a4e68;font-size:20px}
+.talk b{color:#20233a}
+.travel{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.travel figure{border-radius:20px;overflow:hidden;position:relative}
+.travel img{aspect-ratio:3/4.2;object-fit:cover;width:100%;transition:transform .6s}
+.travel figure:hover img{transform:scale(1.06)}
+.travel figcaption{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(32,35,58,.9));color:#fff;padding:44px 18px 14px;font-size:20px;font-weight:700}
+.timeline{border-left:4px solid #f0c9a8;margin-left:10px;padding-left:34px;display:grid;gap:30px}
+.timeline div{position:relative}
+.timeline div::before{content:"";position:absolute;left:-46px;top:10px;width:20px;height:20px;border-radius:50%;background:#c2335f;border:4px solid #fff8f1}
+.timeline b{color:#c2335f}
+.wall{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.wall button{border:0;padding:0;border-radius:18px;overflow:hidden;cursor:pointer;background:#eee}
+.wall img{aspect-ratio:1;object-fit:cover;object-position:center 22%;width:100%;transition:transform .5s}
+.wall button:hover img{transform:scale(1.07)}
+.wall .wide{grid-column:span 2}
+.wall .wide img{aspect-ratio:2.05}
+.contact{background:#20233a;color:#fff;text-align:center}
+.contact .lead{color:#d8daf0;margin-left:auto;margin-right:auto}
+.links{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.links a{background:#fff;color:#20233a;text-decoration:none;font-weight:800;border-radius:999px;padding:13px 28px}
+.links a:hover{background:#ffb35c}
+footer{background:#15172a;color:#fff;padding:42px 0;text-align:center;font-size:20px;line-height:2}
+footer a{color:#ffb35c;text-decoration:none}
+.lb{position:fixed;inset:0;background:rgba(21,23,42,.94);z-index:120;display:none;align-items:center;justify-content:center;flex-direction:column;gap:16px;padding:28px}
+.lb.on{display:flex}
+.lb img{max-height:78vh;border-radius:18px}
+.lb p{color:#fff;font-size:20px;text-align:center}
+.lb button{background:#fff;border:0;border-radius:999px;padding:10px 28px;font-size:20px;font-weight:800;cursor:pointer}
+.heart{position:absolute;color:#ff8fb0;animation:float 7s ease-in infinite;pointer-events:none;font-size:26px}
+@keyframes float{0%{transform:translateY(0) rotate(0);opacity:0}15%{opacity:.85}100%{transform:translateY(-560px) rotate(40deg);opacity:0}}
+@media(max-width:900px){
+ nav{display:none;position:absolute;top:64px;left:16px;right:16px;background:#fff;border-radius:16px;padding:20px;flex-direction:column;box-shadow:0 20px 40px rgba(0,0,0,.18)}
+ nav.open{display:flex}.menu{display:block}.dots{display:none}
+ .hero-grid,.about-grid,.bni-grid{grid-template-columns:1fr}
+ h1{font-size:56px}h2{font-size:36px}.typing{font-size:25px}
+ .stats{grid-template-columns:1fr}.services{grid-template-columns:1fr}.quotes{grid-template-columns:1fr}
+ .travel{grid-template-columns:1fr 1fr}.wall{grid-template-columns:1fr 1fr}
+ section{padding:60px 0}.hero{padding-top:120px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rise{opacity:1;transform:none}}
+</style></head><body id="top">
+<div id="prog"></div>
+<header><div class="nav">
+<a class="logo" href="#top">楊智帆<span>・me26cc</span></a>
+<button class="menu" id="menu" aria-expanded="false">選單</button>
+<nav id="nav">
+<a href="#about">關於智帆</a><a href="#quotes">語錄</a><a href="#services">服務</a><a href="#bni">BNI</a><a href="#travel">情侶日常</a><a href="#wall">照片牆</a><a href="#contact">聯絡</a>
+</nav></div></header>
+<div class="dots" aria-label="段落導覽">
+<a href="#about" aria-label="關於智帆"></a><a href="#quotes" aria-label="語錄"></a><a href="#services" aria-label="服務"></a><a href="#bni" aria-label="BNI"></a><a href="#travel" aria-label="情侶日常"></a><a href="#wall" aria-label="照片牆"></a><a href="#contact" aria-label="聯絡"></a>
+</div>
+<main>
+<section class="hero" id="hero"><div class="wrap hero-grid">
+<div>
+<span class="tag">自娛娛人・一句話就懂</span>
+<h1>楊智帆<br><span class="nw"><span class="pink">感情語錄</span>作家</span></h1>
+<div class="handle">@me26cc・台南</div>
+<div class="typing" id="typing" aria-live="polite"></div>
+<p>感情語錄、心情語錄、情侶日常與旅遊穿搭——他把大家說不出口的心情，寫成一句就懂的話。台下，他是幫品牌被看見的網路行銷人。</p>
+<div class="btns">
+<a class="btn" href="#quotes">看他的語錄</a>
+<a class="btn ghost" href="#contact">商業合作</a>
+</div></div>
+<figure class="hero-photo">
+<div class="stamp">只說<br>真心話</div>
+<img src="images/cover.webp" alt="楊智帆單人照">
+<figcaption>楊智帆本人・<span class="nw">2022-02-26</span></figcaption>
+</figure>
+</div></section>
+<div class="marquee" data-no-nw aria-hidden="true"><div>
+<span>感情語錄</span><span>心情語錄</span><span>KOL</span><span>商業拍攝</span><span>網路行銷</span><span>實體店形象網頁製作</span><span>關鍵字操作</span><span>部落客經紀</span><span>3C 銷售批發</span>
+<span>感情語錄</span><span>心情語錄</span><span>KOL</span><span>商業拍攝</span><span>網路行銷</span><span>實體店形象網頁製作</span><span>關鍵字操作</span><span>部落客經紀</span><span>3C 銷售批發</span>
+</div></div>
+
+<section id="numbers"><div class="wrap">
+<h2><span class="en">NUMBERS</span>被看見的數字</h2>
+<p class="lead">從無名小站時期一路寫到今天，老粉絲陪他走過社群平台的更迭。數字是他的底氣，句子才是他的招牌。</p>
+<div class="stats">
+<div class="stat rise"><b><span data-n="31">0</span> 萬＋</b><span>Facebook 追蹤</span></div>
+<div class="stat rise"><b><span data-n="4.7">0</span> 萬＋</b><span>Instagram 追蹤・藍勾認證</span></div>
+<div class="stat rise"><b><span data-n="2.5">0</span>％</b><span>Instagram 互動率（約）</span></div>
+<div class="stat rise"><b><span data-n="2">0</span> 次</b><span>BNI 主題簡報主講</span></div>
+</div></div></section>
+
+<section id="about"><div class="wrap">
+<h2><span class="en">ABOUT</span>關於智帆</h2>
+<p class="lead"><span class="nw">1987 年 2 月 26 日</span>出生，台南為據點。他的自介只有四個字開頭——「自娛娛人」；先逗笑自己，再陪大家把日子過好。</p>
+<div class="about-grid">
+<img class="rise" src="images/ice.jpg" alt="楊智帆拿著冰淇淋的單人照">
+<div class="bio rise">
+<h3>本人自介，照實搬</h3>
+<p>「自娛娛人／感情語錄作家、心情語錄、KOL、商業拍攝、網路行銷、實體店形象網頁製作、關鍵字操作、部落客經紀、<span class="nw">3C 銷售批發</span>」</p>
+<p>一邊寫語錄陪粉絲談感情，一邊幫品牌做行銷談生意——兩邊靠的都是同一件事：讓人一眼看懂、一句記住。</p>
+<div class="chips"><span>感情語錄</span><span>心情語錄</span><span>情侶穿搭</span><span>台南景點</span><span>台南美食</span><span>楊智帆語錄</span></div>
+</div></div></div></section>
+
+<section class="dark" id="quotes"><div class="wrap">
+<h2><span class="en">QUOTES</span>一句就懂的語錄</h2>
+<p class="lead">幽默自嘲、辛辣直白，落款永遠是「-楊智帆」。點一下卡片，翻到背面看這句話的出處。</p>
+<div class="quotes">
+<button class="flip rise" type="button"><span class="flip-inner">
+<span class="face front"><span class="q">「媽媽跟我說找對象時不能只看別人的外表，我懂了，原來也要看看自己的外表。」</span><span><span class="sign">-楊智帆</span><br><span class="meta">點我翻牌看來源</span></span></span>
+<span class="face back"><span class="q">自嘲，是他最拿手的溫柔。</span><span class="meta">本人 Instagram 公開貼文<br><span class="nw">2026-05-24</span>・東京澀谷站</span></span>
+</span></button>
+<button class="flip rise" type="button"><span class="flip-inner">
+<span class="face front"><span class="q">「不是有上床才叫出軌，當你開始做一件不敢讓對方知道的事，你就已經背叛他了。」</span><span><span class="sign">-楊智帆</span><br><span class="meta">點我翻牌看來源</span></span></span>
+<span class="face back"><span class="q">感情裡的界線，他說得比誰都清楚。</span><span class="meta">本人 Instagram 公開貼文<br><span class="nw">2026-05-24</span></span></span>
+</span></button>
+<button class="flip rise" type="button"><span class="flip-inner">
+<span class="face front"><span class="q">「有女朋友的人，對女朋友的閨蜜好一點；閨蜜不喜歡你，你大概就快分手了。」</span><span><span class="sign">-楊智帆</span><br><span class="meta">點我翻牌看來源</span></span></span>
+<span class="face back"><span class="q">笑著說的，往往都是真的。</span><span class="meta">本人 Instagram 公開貼文<br><span class="nw">2025-07-05</span>・閨蜜使用方式</span></span>
+</span></button>
+</div>
+<p class="hint">更多語錄在他的 <a href="https://www.instagram.com/me26cc/" target="_blank" rel="noopener" style="color:#ffb35c">Instagram @me26cc</a> 與 <a href="https://www.facebook.com/me26cc/" target="_blank" rel="noopener" style="color:#ffb35c">Facebook 楊智帆（貓貓）</a>，天天更新心情。</p>
+</div></section>
+
+<section id="services"><div class="wrap">
+<h2><span class="en">SERVICES</span>他能幫你做的事</h2>
+<p class="lead">寫給粉絲的是心情，寫給品牌的是生意。從內容、拍攝到關鍵字排名，一條龍讓你的店被看見。</p>
+<div class="services">
+<div class="svc rise"><h3>KOL 合作</h3><p>感情與生活風格受眾，開箱、團購、品牌曝光都接。</p></div>
+<div class="svc rise"><h3>商業拍攝</h3><p>情侶穿搭與旅遊拍攝的功力，用在你的產品與店面。</p></div>
+<div class="svc rise"><h3>網路行銷</h3><p>完整行銷團隊服務，讓對的人找到你。</p></div>
+<div class="svc rise"><h3>實體店形象網頁</h3><p>幫實體店做一張拿得出手的門面網頁。</p></div>
+<div class="svc rise"><h3>關鍵字操作</h3><p>SEO 關鍵字排名，搜尋的時候排在前面。</p></div>
+<div class="svc rise"><h3>部落客經紀</h3><p>媒合合適的部落客，替品牌說故事。</p></div>
+<div class="svc rise"><h3><span class="nw">3C 銷售批發</span></h3><p>3C 產品銷售與批發，通路經驗一併到位。</p></div>
+<div class="svc rise"><h3>語錄授權合作</h3><p>一句話的影響力，也能成為品牌的記憶點。</p></div>
+</div></div></section>
+
+<section class="bni" id="bni"><div class="wrap">
+<h2><span class="en">BNI</span>在商會，他講行銷</h2>
+<div class="bni-grid">
+<div>
+<p>楊智帆是 BNI 大台南真鑽鈦金分會會員，專業別「網路行銷」。在例會的主題簡報裡，他把自己經營社群十多年的心法，講給一屋子的老闆聽。</p>
+<div class="bigquote">「行銷要被看見<br>才是關鍵」</div>
+<div class="talk rise"><b><span class="nw">2025-12-16</span>・第 <span class="nw">303 次</span>例會主題簡報</b><p>「網路行銷－楊智帆」，分享 SEO 關鍵字排名與引薦，於台南桂田酒店。</p></div>
+<div class="talk rise"><b><span class="nw">2026-05-12</span>・例會主題簡報</b><p>「行銷要被看見才是關鍵」，網路行銷楊智帆主講，於台南桂田酒店。</p></div>
+</div>
+<img class="rise" src="images/close.webp" alt="楊智帆近照">
+</div></div></section>
+
+<section id="travel"><div class="wrap">
+<h2><span class="en">DAILY LIFE</span>情侶日常，走遍世界</h2>
+<p class="lead">語錄寫的是別人的感情，日常過的是自己的日子。從釜山海邊到大阪街頭，情侶穿搭與旅行，是他版面上最甜的連載。</p>
+<div class="travel">
+<figure class="rise"><img src="images/busan-beach.webp" alt="釜山海灘合照"><figcaption>釜山・海灘</figcaption></figure>
+<figure class="rise"><img src="images/busan-wall.jpg" alt="釜山石牆合照"><figcaption>釜山・石牆老街</figcaption></figure>
+<figure class="rise"><img src="images/osaka-night.jpg" alt="大阪夜景合照"><figcaption>大阪・夜景</figcaption></figure>
+<figure class="rise"><img src="images/dotonbori.jpg" alt="道頓堀合照"><figcaption>大阪・道頓堀</figcaption></figure>
+</div></div></section>
+
+<section id="story"><div class="wrap">
+<h2><span class="en">STORY</span>一路寫到今天</h2>
+<p class="lead">平台換了一個又一個，他的人設從來沒換：說真心話、逗大家笑。</p>
+<div class="timeline">
+<div class="rise"><b>無名小站時期</b><p>早在無名小站的年代就開始經營，老粉絲一路跟到今天，還有人留言「我從無名小站看著你到現在」。</p></div>
+<div class="rise"><b><span class="nw">2011–2012 年</span></b><p>早期造型照與封面拼圖，是那個年代網紅的標配——也是他青春的證據。</p></div>
+<div class="rise"><b>感情語錄作家</b><p>以 @me26cc 經營 Facebook 與 Instagram，感情語錄、心情語錄成為招牌，Facebook 追蹤突破 <span class="nw">31 萬</span>。</p></div>
+<div class="rise"><b>網路行銷人</b><p>把經營自己的經驗變成服務：KOL、商業拍攝、關鍵字操作、部落客經紀，加入 BNI 真鑽鈦金分會，以網路行銷為專業別。</p></div>
+<div class="rise"><b>現在</b><p>語錄照寫、日常照拍、生意照做。自娛娛人，是他給自己的註腳。</p></div>
+</div></div></section>
+
+<section id="wall"><div class="wrap">
+<h2><span class="en">PHOTOS</span>照片牆</h2>
+<p class="lead">從早期造型到現在的日常，點任一張可以放大看。</p>
+<div class="wall">
+<button type="button" data-i="0"><img src="images/cover.webp" alt="楊智帆單人照"></button>
+<button type="button" data-i="1"><img src="images/solo2.jpg" alt="楊智帆單人照"></button>
+<button type="button" data-i="2"><img src="images/ice.jpg" alt="楊智帆拿冰淇淋"></button>
+<button type="button" data-i="3"><img src="images/close.webp" alt="楊智帆近照"></button>
+<button type="button" class="wide" data-i="4"><img src="images/collage.jpg" alt="楊智帆早期七造型拼圖"></button>
+<button type="button" data-i="5"><img src="images/early.jpg" alt="楊智帆早期全身照"></button>
+<button type="button" data-i="6"><img src="images/busan-beach.webp" alt="釜山海灘"></button>
+<button type="button" data-i="7"><img src="images/busan-wall.jpg" alt="釜山石牆老街"></button>
+<button type="button" data-i="8"><img src="images/osaka-night.jpg" alt="大阪夜景"></button>
+<button type="button" data-i="9"><img src="images/dotonbori.jpg" alt="大阪道頓堀"></button>
+</div></div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+<h2><span class="en">CONTACT</span>找智帆合作</h2>
+<p class="lead">商業拍攝、網路行銷、關鍵字操作，或想讓品牌被更多人看見——寫信給他，或直接到社群找他。</p>
+<div class="links">
+<a href="mailto:me26cc@gmail.com">me26cc@gmail.com</a>
+<a href="https://www.facebook.com/me26cc/" target="_blank" rel="noopener">Facebook 楊智帆（貓貓）</a>
+<a href="https://www.instagram.com/me26cc/" target="_blank" rel="noopener">Instagram @me26cc</a>
+</div></div></section>
+</main>
+<footer><div class="wrap">
+<div>本網頁由 Muse AI 製作</div>
+<div><a href="https://www.bymyway.com/" target="_blank" rel="noopener">出品人 大樹教練</a></div>
+<div><a href="https://event.bymyway.com/curated/rongtree/" target="_blank" rel="noopener">友善連結 榮樹下</a></div>
+<div><a href="https://event.bymyway.com/curated/skyteam/" target="_blank" rel="noopener">顧問師天團・人才軍火庫</a></div>
+</div></footer>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="照片放大"><img id="lbi" alt=""><p id="lbc"></p><button type="button" id="lbx">關閉</button></div>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.08});
+document.querySelectorAll('.rise').forEach(el=>io.observe(el));
+function revealInView(){document.querySelectorAll('.rise:not(.show)').forEach(el=>{const r=el.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)el.classList.add('show')})}
+addEventListener('load',()=>{revealInView();setTimeout(revealInView,400)});addEventListener('hashchange',()=>{setTimeout(revealInView,650);setTimeout(revealInView,1300)});revealInView();
+// typing quotes
+const lines=['自娛娛人，先逗笑自己。','感情的事，一句話就懂。','行銷要被看見，才是關鍵。','-楊智帆'];
+const ty=document.getElementById('typing');let li=0,ci=0,del=false;
+(function tick(){const s=lines[li];ty.textContent=s.slice(0,ci);
+ if(!del){ci++;if(ci>s.length){del=true;setTimeout(tick,1600);return}}
+ else{ci--;if(ci===0){del=false;li=(li+1)%lines.length}}
+ setTimeout(tick,del?38:95)})();
+// hearts
+const hero=document.getElementById('hero');
+for(let i=0;i<14;i++){const h=document.createElement('span');h.className='heart';h.textContent='♥';h.style.left=(4+Math.random()*92)+'%';h.style.bottom='-30px';h.style.animationDelay=(Math.random()*7)+'s';h.style.fontSize=(20+Math.random()*18)+'px';hero.appendChild(h)}
+// counters
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);
+ const el=e.target,n=parseFloat(el.dataset.n),dec=String(el.dataset.n).includes('.');let v=0;
+ const step=()=>{v+=n/55;if(v>=n)v=n;el.textContent=dec?v.toFixed(1):Math.round(v);if(v<n)requestAnimationFrame(step)};step()}),{threshold:.5});
+document.querySelectorAll('[data-n]').forEach(el=>cio.observe(el));
+// flip cards
+document.querySelectorAll('.flip').forEach(c=>c.addEventListener('click',()=>c.classList.toggle('flipped')));
+// nav + progress + dots
+const menu=document.getElementById('menu'),nav=document.getElementById('nav');
+menu.addEventListener('click',()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+const prog=document.getElementById('prog'),secs=[...document.querySelectorAll('main section[id]')];
+addEventListener('scroll',()=>{const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+ let cur='';secs.forEach(s=>{if(s.getBoundingClientRect().top<160)cur=s.id});
+ document.querySelectorAll('nav a,.dots a').forEach(a=>a.classList.toggle('cur',a.getAttribute('href')==='#'+cur))},{passive:true});
+// lightbox
+const LB=[['images/cover.webp','楊智帆・2022-02-26'],['images/solo2.jpg','楊智帆・2021-12-19'],['images/ice.jpg','楊智帆・2021-01-18'],['images/close.webp','楊智帆・2020-11-03'],['images/collage.jpg','早期七造型拼圖・2012'],['images/early.jpg','早期全身照・2011'],['images/busan-beach.webp','釜山・海灘'],['images/busan-wall.jpg','釜山・石牆老街'],['images/osaka-night.jpg','大阪・夜景'],['images/dotonbori.jpg','大阪・道頓堀']];
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbc=document.getElementById('lbc');
+document.querySelectorAll('.wall button').forEach(b=>b.addEventListener('click',()=>{const d=LB[+b.dataset.i];lbi.src=d[0];lbi.alt=d[1];lbc.textContent=d[1];lb.classList.add('on')}));
+const close=()=>lb.classList.remove('on');document.getElementById('lbx').addEventListener('click',close);
+lb.addEventListener('click',e=>{if(e.target===lb)close()});addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+</script></body></html>
