@@ -64,7 +64,7 @@ h1 .pink{color:#c2335f}
 .chips span{background:#fff;color:#20233a;border-radius:999px;padding:6px 18px;font-size:20px;font-weight:700}
 .dark{background:#20233a;color:#fff}
 .dark .lead{color:#d8daf0}
-.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
 .flip{perspective:1200px;min-height:380px;cursor:pointer;background:none;border:0;text-align:left;font:inherit}
 .flip-inner{display:block;position:relative;width:100%;height:100%;min-height:380px;transition:transform .8s;transform-style:preserve-3d}
 .flip.flipped .flip-inner{transform:rotateY(180deg)}
@@ -89,16 +89,11 @@ h1 .pink{color:#c2335f}
 .talk{background:#fff;color:#20233a;border-radius:18px;padding:22px 26px;margin-top:18px;border-left:8px solid #c2335f}
 .talk p{color:#4a4e68;font-size:20px}
 .talk b{color:#20233a}
-.travel{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.travel figure{border-radius:20px;overflow:hidden;position:relative}
-.travel img{aspect-ratio:3/4.2;object-fit:cover;width:100%;transition:transform .6s}
-.travel figure:hover img{transform:scale(1.06)}
-.travel figcaption{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(32,35,58,.9));color:#fff;padding:44px 18px 14px;font-size:20px;font-weight:700}
 .timeline{border-left:4px solid #f0c9a8;margin-left:10px;padding-left:34px;display:grid;gap:30px}
 .timeline div{position:relative}
 .timeline div::before{content:"";position:absolute;left:-46px;top:10px;width:20px;height:20px;border-radius:50%;background:#c2335f;border:4px solid #fff8f1}
 .timeline b{color:#c2335f}
-.wall{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.wall{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .wall button{border:0;padding:0;border-radius:18px;overflow:hidden;cursor:pointer;background:#eee}
 .wall img{aspect-ratio:1;object-fit:cover;object-position:center 22%;width:100%;transition:transform .5s}
 .wall button:hover img{transform:scale(1.07)}
@@ -124,7 +119,7 @@ footer a{color:#ffb35c;text-decoration:none}
  .hero-grid,.about-grid,.bni-grid{grid-template-columns:1fr}
  h1{font-size:56px}h2{font-size:36px}.typing{font-size:25px}
  .stats{grid-template-columns:1fr}.services{grid-template-columns:1fr}.quotes{grid-template-columns:1fr}
- .travel{grid-template-columns:1fr 1fr}.wall{grid-template-columns:1fr 1fr}
+ .wall{grid-template-columns:1fr 1fr}
  section{padding:60px 0}.hero{padding-top:120px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rise{opacity:1;transform:none}}
@@ -134,10 +129,10 @@ footer a{color:#ffb35c;text-decoration:none}
 <a class="logo" href="#top">楊智帆<span>・me26cc</span></a>
 <button class="menu" id="menu" aria-expanded="false">選單</button>
 <nav id="nav">
-<a href="#about">關於智帆</a><a href="#quotes">語錄</a><a href="#services">服務</a><a href="#bni">BNI</a><a href="#travel">情侶日常</a><a href="#wall">照片牆</a><a href="#contact">聯絡</a>
+<a href="#about">關於智帆</a><a href="#quotes">語錄</a><a href="#services">服務</a><a href="#bni">BNI</a><a href="#wall">照片牆</a><a href="#contact">聯絡</a>
 </nav></div></header>
 <div class="dots" aria-label="段落導覽">
-<a href="#about" aria-label="關於智帆"></a><a href="#quotes" aria-label="語錄"></a><a href="#services" aria-label="服務"></a><a href="#bni" aria-label="BNI"></a><a href="#travel" aria-label="情侶日常"></a><a href="#wall" aria-label="照片牆"></a><a href="#contact" aria-label="聯絡"></a>
+<a href="#about" aria-label="關於智帆"></a><a href="#quotes" aria-label="語錄"></a><a href="#services" aria-label="服務"></a><a href="#bni" aria-label="BNI"></a><a href="#wall" aria-label="照片牆"></a><a href="#contact" aria-label="聯絡"></a>
 </div>
 <main>
 <section class="hero" id="hero"><div class="wrap hero-grid">
@@ -146,7 +141,7 @@ footer a{color:#ffb35c;text-decoration:none}
 <h1>楊智帆<br><span class="nw"><span class="pink">感情語錄</span>作家</span></h1>
 <div class="handle">@me26cc・台南</div>
 <div class="typing" id="typing" aria-live="polite"></div>
-<p>感情語錄、心情語錄、情侶日常與旅遊穿搭——他把大家說不出口的心情，寫成一句就懂的話。台下，他是幫品牌被看見的網路行銷人。</p>
+<p>感情語錄、心情語錄、旅遊穿搭與日常分享——他把大家說不出口的心情，寫成一句就懂的話。台下，他是幫品牌被看見的網路行銷人。</p>
 <div class="btns">
 <a class="btn" href="#quotes">看他的語錄</a>
 <a class="btn ghost" href="#contact">商業合作</a>
@@ -181,7 +176,7 @@ footer a{color:#ffb35c;text-decoration:none}
 <h3>本人自介，照實搬</h3>
 <p>「自娛娛人／感情語錄作家、心情語錄、KOL、商業拍攝、網路行銷、實體店形象網頁製作、關鍵字操作、部落客經紀、<span class="nw">3C 銷售批發</span>」</p>
 <p>一邊寫語錄陪粉絲談感情，一邊幫品牌做行銷談生意——兩邊靠的都是同一件事：讓人一眼看懂、一句記住。</p>
-<div class="chips"><span>感情語錄</span><span>心情語錄</span><span>情侶穿搭</span><span>台南景點</span><span>台南美食</span><span>楊智帆語錄</span></div>
+<div class="chips"><span>感情語錄</span><span>心情語錄</span><span>旅遊穿搭</span><span>台南景點</span><span>台南美食</span><span>楊智帆語錄</span></div>
 </div></div></div></section>
 
 <section class="dark" id="quotes"><div class="wrap">
@@ -196,10 +191,6 @@ footer a{color:#ffb35c;text-decoration:none}
 <span class="face front"><span class="q">「不是有上床才叫出軌，當你開始做一件不敢讓對方知道的事，你就已經背叛他了。」</span><span><span class="sign">-楊智帆</span><br><span class="meta">點我翻牌看來源</span></span></span>
 <span class="face back"><span class="q">感情裡的界線，他說得比誰都清楚。</span><span class="meta">本人 Instagram 公開貼文<br><span class="nw">2026-05-24</span></span></span>
 </span></button>
-<button class="flip rise" type="button"><span class="flip-inner">
-<span class="face front"><span class="q">「有女朋友的人，對女朋友的閨蜜好一點；閨蜜不喜歡你，你大概就快分手了。」</span><span><span class="sign">-楊智帆</span><br><span class="meta">點我翻牌看來源</span></span></span>
-<span class="face back"><span class="q">笑著說的，往往都是真的。</span><span class="meta">本人 Instagram 公開貼文<br><span class="nw">2025-07-05</span>・閨蜜使用方式</span></span>
-</span></button>
 </div>
 <p class="hint">更多語錄在他的 <a href="https://www.instagram.com/me26cc/" target="_blank" rel="noopener" style="color:#ffb35c">Instagram @me26cc</a> 與 <a href="https://www.facebook.com/me26cc/" target="_blank" rel="noopener" style="color:#ffb35c">Facebook 楊智帆（貓貓）</a>，天天更新心情。</p>
 </div></section>
@@ -209,7 +200,7 @@ footer a{color:#ffb35c;text-decoration:none}
 <p class="lead">寫給粉絲的是心情，寫給品牌的是生意。從內容、拍攝到關鍵字排名，一條龍讓你的店被看見。</p>
 <div class="services">
 <div class="svc rise"><h3>KOL 合作</h3><p>感情與生活風格受眾，開箱、團購、品牌曝光都接。</p></div>
-<div class="svc rise"><h3>商業拍攝</h3><p>情侶穿搭與旅遊拍攝的功力，用在你的產品與店面。</p></div>
+<div class="svc rise"><h3>商業拍攝</h3><p>旅遊穿搭與景點拍攝的功力，用在你的產品與店面。</p></div>
 <div class="svc rise"><h3>網路行銷</h3><p>完整行銷團隊服務，讓對的人找到你。</p></div>
 <div class="svc rise"><h3>實體店形象網頁</h3><p>幫實體店做一張拿得出手的門面網頁。</p></div>
 <div class="svc rise"><h3>關鍵字操作</h3><p>SEO 關鍵字排名，搜尋的時候排在前面。</p></div>
@@ -230,15 +221,6 @@ footer a{color:#ffb35c;text-decoration:none}
 <img class="rise" src="images/close.webp" alt="楊智帆近照">
 </div></div></section>
 
-<section id="travel"><div class="wrap">
-<h2><span class="en">DAILY LIFE</span>情侶日常，走遍世界</h2>
-<p class="lead">語錄寫的是別人的感情，日常過的是自己的日子。從釜山海邊到大阪街頭，情侶穿搭與旅行，是他版面上最甜的連載。</p>
-<div class="travel">
-<figure class="rise"><img src="images/busan-beach.webp" alt="釜山海灘合照"><figcaption>釜山・海灘</figcaption></figure>
-<figure class="rise"><img src="images/busan-wall.jpg" alt="釜山石牆合照"><figcaption>釜山・石牆老街</figcaption></figure>
-<figure class="rise"><img src="images/osaka-night.jpg" alt="大阪夜景合照"><figcaption>大阪・夜景</figcaption></figure>
-<figure class="rise"><img src="images/dotonbori.jpg" alt="道頓堀合照"><figcaption>大阪・道頓堀</figcaption></figure>
-</div></div></section>
 
 <section id="story"><div class="wrap">
 <h2><span class="en">STORY</span>一路寫到今天</h2>
@@ -261,10 +243,6 @@ footer a{color:#ffb35c;text-decoration:none}
 <button type="button" data-i="3"><img src="images/close.webp" alt="楊智帆近照"></button>
 <button type="button" class="wide" data-i="4"><img src="images/collage.jpg" alt="楊智帆早期七造型拼圖"></button>
 <button type="button" data-i="5"><img src="images/early.jpg" alt="楊智帆早期全身照"></button>
-<button type="button" data-i="6"><img src="images/busan-beach.webp" alt="釜山海灘"></button>
-<button type="button" data-i="7"><img src="images/busan-wall.jpg" alt="釜山石牆老街"></button>
-<button type="button" data-i="8"><img src="images/osaka-night.jpg" alt="大阪夜景"></button>
-<button type="button" data-i="9"><img src="images/dotonbori.jpg" alt="大阪道頓堀"></button>
 </div></div></section>
 
 <section class="contact" id="contact"><div class="wrap">
@@ -314,7 +292,7 @@ addEventListener('scroll',()=>{const h=document.documentElement;prog.style.width
  let cur='';secs.forEach(s=>{if(s.getBoundingClientRect().top<160)cur=s.id});
  document.querySelectorAll('nav a,.dots a').forEach(a=>a.classList.toggle('cur',a.getAttribute('href')==='#'+cur))},{passive:true});
 // lightbox
-const LB=[['images/cover.webp','楊智帆・2022-02-26'],['images/solo2.jpg','楊智帆・2021-12-19'],['images/ice.jpg','楊智帆・2021-01-18'],['images/close.webp','楊智帆・2020-11-03'],['images/collage.jpg','早期七造型拼圖・2012'],['images/early.jpg','早期全身照・2011'],['images/busan-beach.webp','釜山・海灘'],['images/busan-wall.jpg','釜山・石牆老街'],['images/osaka-night.jpg','大阪・夜景'],['images/dotonbori.jpg','大阪・道頓堀']];
+const LB=[['images/cover.webp','楊智帆・2022-02-26'],['images/solo2.jpg','楊智帆・2021-12-19'],['images/ice.jpg','楊智帆・2021-01-18'],['images/close.webp','楊智帆・2020-11-03'],['images/collage.jpg','早期七造型拼圖・2012'],['images/early.jpg','早期全身照・2011']];
 const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbc=document.getElementById('lbc');
 document.querySelectorAll('.wall button').forEach(b=>b.addEventListener('click',()=>{const d=LB[+b.dataset.i];lbi.src=d[0];lbi.alt=d[1];lbc.textContent=d[1];lb.classList.add('on')}));
 const close=()=>lb.classList.remove('on');document.getElementById('lbx').addEventListener('click',close);
