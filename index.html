@@ -153,7 +153,7 @@ footer a{color:#ffb35c;text-decoration:none}
 </div></div>
 <figure class="hero-photo">
 <div class="stamp">只說<br>真心話</div>
-<img src="images/cover.jpg" alt="楊智帆單人照">
+<img src="images/cover.webp" alt="楊智帆單人照">
 <figcaption>楊智帆本人・<span class="nw">2022-02-26</span></figcaption>
 </figure>
 </div></section>
@@ -227,14 +227,14 @@ footer a{color:#ffb35c;text-decoration:none}
 <div class="talk rise"><b><span class="nw">2025-12-16</span>・第 <span class="nw">303 次</span>例會主題簡報</b><p>「網路行銷－楊智帆」，分享 SEO 關鍵字排名與引薦，於台南桂田酒店。</p></div>
 <div class="talk rise"><b><span class="nw">2026-05-12</span>・例會主題簡報</b><p>「行銷要被看見才是關鍵」，網路行銷楊智帆主講，於台南桂田酒店。</p></div>
 </div>
-<img class="rise" src="images/close.jpg" alt="楊智帆近照">
+<img class="rise" src="images/close.webp" alt="楊智帆近照">
 </div></div></section>
 
 <section id="travel"><div class="wrap">
 <h2><span class="en">DAILY LIFE</span>情侶日常，走遍世界</h2>
 <p class="lead">語錄寫的是別人的感情，日常過的是自己的日子。從釜山海邊到大阪街頭，情侶穿搭與旅行，是他版面上最甜的連載。</p>
 <div class="travel">
-<figure class="rise"><img src="images/busan-beach.jpg" alt="釜山海灘合照"><figcaption>釜山・海灘</figcaption></figure>
+<figure class="rise"><img src="images/busan-beach.webp" alt="釜山海灘合照"><figcaption>釜山・海灘</figcaption></figure>
 <figure class="rise"><img src="images/busan-wall.jpg" alt="釜山石牆合照"><figcaption>釜山・石牆老街</figcaption></figure>
 <figure class="rise"><img src="images/osaka-night.jpg" alt="大阪夜景合照"><figcaption>大阪・夜景</figcaption></figure>
 <figure class="rise"><img src="images/dotonbori.jpg" alt="道頓堀合照"><figcaption>大阪・道頓堀</figcaption></figure>
@@ -255,13 +255,13 @@ footer a{color:#ffb35c;text-decoration:none}
 <h2><span class="en">PHOTOS</span>照片牆</h2>
 <p class="lead">從早期造型到現在的日常，點任一張可以放大看。</p>
 <div class="wall">
-<button type="button" data-i="0"><img src="images/cover.jpg" alt="楊智帆單人照"></button>
+<button type="button" data-i="0"><img src="images/cover.webp" alt="楊智帆單人照"></button>
 <button type="button" data-i="1"><img src="images/solo2.jpg" alt="楊智帆單人照"></button>
 <button type="button" data-i="2"><img src="images/ice.jpg" alt="楊智帆拿冰淇淋"></button>
-<button type="button" data-i="3"><img src="images/close.jpg" alt="楊智帆近照"></button>
+<button type="button" data-i="3"><img src="images/close.webp" alt="楊智帆近照"></button>
 <button type="button" class="wide" data-i="4"><img src="images/collage.jpg" alt="楊智帆早期七造型拼圖"></button>
 <button type="button" data-i="5"><img src="images/early.jpg" alt="楊智帆早期全身照"></button>
-<button type="button" data-i="6"><img src="images/busan-beach.jpg" alt="釜山海灘"></button>
+<button type="button" data-i="6"><img src="images/busan-beach.webp" alt="釜山海灘"></button>
 <button type="button" data-i="7"><img src="images/busan-wall.jpg" alt="釜山石牆老街"></button>
 <button type="button" data-i="8"><img src="images/osaka-night.jpg" alt="大阪夜景"></button>
 <button type="button" data-i="9"><img src="images/dotonbori.jpg" alt="大阪道頓堀"></button>
@@ -314,7 +314,7 @@ addEventListener('scroll',()=>{const h=document.documentElement;prog.style.width
  let cur='';secs.forEach(s=>{if(s.getBoundingClientRect().top<160)cur=s.id});
  document.querySelectorAll('nav a,.dots a').forEach(a=>a.classList.toggle('cur',a.getAttribute('href')==='#'+cur))},{passive:true});
 // lightbox
-const LB=[['images/cover.jpg','楊智帆・2022-02-26'],['images/solo2.jpg','楊智帆・2021-12-19'],['images/ice.jpg','楊智帆・2021-01-18'],['images/close.jpg','楊智帆・2020-11-03'],['images/collage.jpg','早期七造型拼圖・2012'],['images/early.jpg','早期全身照・2011'],['images/busan-beach.jpg','釜山・海灘'],['images/busan-wall.jpg','釜山・石牆老街'],['images/osaka-night.jpg','大阪・夜景'],['images/dotonbori.jpg','大阪・道頓堀']];
+const LB=[['images/cover.webp','楊智帆・2022-02-26'],['images/solo2.jpg','楊智帆・2021-12-19'],['images/ice.jpg','楊智帆・2021-01-18'],['images/close.webp','楊智帆・2020-11-03'],['images/collage.jpg','早期七造型拼圖・2012'],['images/early.jpg','早期全身照・2011'],['images/busan-beach.webp','釜山・海灘'],['images/busan-wall.jpg','釜山・石牆老街'],['images/osaka-night.jpg','大阪・夜景'],['images/dotonbori.jpg','大阪・道頓堀']];
 const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbc=document.getElementById('lbc');
 document.querySelectorAll('.wall button').forEach(b=>b.addEventListener('click',()=>{const d=LB[+b.dataset.i];lbi.src=d[0];lbi.alt=d[1];lbc.textContent=d[1];lb.classList.add('on')}));
 const close=()=>lb.classList.remove('on');document.getElementById('lbx').addEventListener('click',close);
